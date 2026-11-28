@@ -255,6 +255,157 @@ I still ship my own things. [A Trade A Day](https://atradeaday.com) turns live m
   ],
   projects: [
     {
+      title: "shipwith",
+      href: "https://app.shipwith.si",
+      dates: "Oct 2026 - Present",
+      active: true,
+      description:
+        "AI teammates that never clock out. Each bot gets its own memory, a schedule and a shared cloud computer. Give one a job, close the laptop and hear back on the web, in the terminal, on Telegram or in Slack.",
+      technologies: [
+        "Cloudflare Workers",
+        "Durable Objects",
+        "Workflows",
+        "Temporal",
+        "OpenRouter",
+        "TypeScript",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://app.shipwith.si",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/images/shipwith.jpg",
+      video: "",
+    },
+    {
+      title: "Latch",
+      href: "https://latch.shipwith.si",
+      dates: "Nov 2026 - Present",
+      active: true,
+      description:
+        "Agents get the access, never the key. A local proxy swaps real secrets in only for calls you allow and scrubs them from replies. Keys live in the Secure Enclave, with a menu-bar switch to revoke everything.",
+      technologies: ["Go", "Swift", "Secure Enclave", "SwiftUI", "MCP"],
+      links: [
+        {
+          type: "Website",
+          href: "https://latch.shipwith.si",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Source",
+          href: "https://github.com/HUSAM-07/latch",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "/images/latch.jpg",
+      video: "",
+    },
+    {
+      title: "Zettle",
+      href: "https://zettle.ihusam.tech",
+      dates: "Oct 2026 - Present",
+      active: true,
+      description:
+        "Save X posts, reels, YouTube videos and PDFs, then find them by whatever you remember, even something only shown on screen in a video. The library doubles as an MCP server for your AI assistant.",
+      technologies: [
+        "Cloudflare Workers",
+        "D1",
+        "R2",
+        "Hono",
+        "React",
+        "Chrome Extension",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://zettle.ihusam.tech",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/images/zettle.jpg",
+      video: "",
+    },
+    {
+      title: "CITED",
+      href: "https://caaash.shipwith.si",
+      dates: "Nov 2026",
+      active: true,
+      description:
+        "Affiliate payouts for AI shopping agents: creators get paid when their review provably changed what an agent bought, not for a click. Built on PayPal for the PayPal AI Hackathon.",
+      technologies: [
+        "PayPal APIs",
+        "MCP",
+        "Cloudflare Workers",
+        "LLM evals",
+        "TypeScript",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://caaash.shipwith.si",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Source",
+          href: "https://github.com/HUSAM-07/hack-paypal",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "/images/cited.jpg",
+      video: "",
+    },
+    {
+      title: "Context",
+      href: "https://context.shipwith.si",
+      dates: "Nov 2026",
+      active: true,
+      description:
+        "Every paper and talk Hacker News keeps recommending, 7,500 in all, joined into one knowledge graph. Humans get a site to browse; agents get an MCP server and a REST API.",
+      technologies: [
+        "Cloudflare Workers",
+        "D1 FTS5",
+        "Vectorize",
+        "Workers AI",
+        "MCP",
+        "React",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://context.shipwith.si",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/images/context.jpg",
+      video: "",
+    },
+    {
+      title: "Bloop",
+      href: "https://bloop.ihusam.tech",
+      dates: "Oct 2026",
+      active: true,
+      description:
+        "A chat app where answers become small working interfaces: sliders, charts, maps and checklists, compiled while the reply streams and run in a sandbox. Click around without calling the model again.",
+      technologies: [
+        "Cloudflare Workers",
+        "D1",
+        "React",
+        "Custom DSL",
+        "Sandboxed workers",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://bloop.ihusam.tech",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/images/bloop.jpg",
+      video: "",
+    },
+    {
       title: "A Trade A Day",
       href: "https://atradeaday.com",
       dates: "Mar 2026 - Present",
@@ -436,24 +587,6 @@ I still ship my own things. [A Trade A Day](https://atradeaday.com) turns live m
         },
       ],
       image: "/Image_CNN.png",
-      video: "",
-    },
-    {
-      title: "Security Compliance Dashboard",
-      href: "https://www.behance.net/gallery/168506855/Security-Compliance-Dashboard",
-      dates: "Apr 2023 - Sep 2023",
-      active: true,
-      description:
-        "The MVP I designed and built at Styx: a single view of a company's security compliance status. It helped lift the startup's valuation by 27%.",
-      technologies: ["Next.js", "Figma"],
-      links: [
-        {
-          type: "Design",
-          href: "https://www.behance.net/gallery/168506855/Security-Compliance-Dashboard",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "/styx.png",
       video: "",
     },
   ],
